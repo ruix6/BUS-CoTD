@@ -1,0 +1,2034 @@
+[
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[391, 70, 266, 227]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[436, 199, 154, 110]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[435, 70, 285, 198]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[438, 67, 285, 199]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[386, 400, 170, 135]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[110, 122, 688, 376]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[317, 244, 484, 240]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[419, 74, 254, 216]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[218, 244, 550, 305]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_010.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[672, 184, 203, 247]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[696, 136, 303, 353]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[665, 80, 334, 310]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_016.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[668, 94, 331, 331]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[500, 84, 307, 250]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_018.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[457, 67, 307, 206]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[406, 122, 461, 272]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[250, 211, 488, 245]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_021.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[149, 85, 758, 227]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_022.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[438, 66, 286, 173]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_023.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[100, 242, 258, 166]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_026.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[731, 386, 142, 136]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ALWI_027.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[88, 112, 626, 529]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[297, 105, 621, 531]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[275, 150, 522, 547]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[238, 140, 509, 549]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[107, 125, 669, 622]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[125, 130, 714, 645]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[383, 267, 175, 178]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ANFO_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[384, 95, 199, 174]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[492, 272, 239, 216]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[377, 176, 167, 141]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[203, 268, 103, 122]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[446, 265, 93, 105]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[128, 270, 102, 105]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[535, 107, 93, 107]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[522, 127, 91, 100]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[754, 214, 117, 105]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_016.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[287, 221, 89, 103]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_027.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[577, 255, 273, 214]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ASSC_028.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[668, 90, 225, 138]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[684, 231, 168, 163]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[509, 204, 266, 151]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[330, 108, 342, 465]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[233, 79, 459, 683]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_010.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[296, 94, 282, 331]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[223, 79, 407, 331]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[197, 87, 570, 533]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[306, 209, 149, 97]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_016.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[571, 160, 198, 113]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CAWI_023.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[310, 219, 156, 179]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHCO_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[371, 79, 330, 561]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHSP_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[367, 94, 327, 524]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHSP_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[261, 79, 311, 519]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHSP_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[220, 87, 509, 820]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHSP_010.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[240, 283, 491, 343]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[410, 207, 228, 351]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[405, 211, 228, 351]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[264, 310, 503, 356]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[313, 234, 156, 176]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[327, 339, 177, 204]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[518, 485, 108, 143]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[73, 384, 241, 275]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[39, 381, 248, 313]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[507, 526, 233, 255]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[601, 531, 230, 265]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_018.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[317, 310, 241, 249]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[503, 290, 129, 90]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[495, 273, 153, 99]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CHVI_021.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[446, 273, 141, 168]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CODE_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[443, 260, 150, 176]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CODE_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[462, 254, 196, 204]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CODE_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[434, 267, 179, 155]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CODE_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[273, 61, 570, 463]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[314, 46, 544, 478]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[403, 85, 434, 405]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[432, 70, 449, 470]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[383, 84, 503, 447]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_016.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[211, 74, 567, 546]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[237, 85, 525, 533]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COPE_018.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[196, 64, 449, 169]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COST_010.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[254, 44, 505, 231]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COST_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[262, 214, 385, 267]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COVA_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[261, 216, 411, 495]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COVA_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[296, 237, 391, 501]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/COVA_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[414, 153, 321, 397]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CRCI_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[433, 132, 318, 442]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CRCI_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[358, 165, 275, 412]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/CRCI_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[794, 412, 130, 87]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[788, 412, 122, 90]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[421, 85, 139, 105]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[300, 214, 197, 163]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[457, 432, 146, 85]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[450, 392, 310, 239]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[629, 219, 96, 115]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[640, 219, 93, 118]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[429, 179, 148, 206]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[469, 163, 156, 181]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_016.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[480, 163, 155, 191]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[488, 150, 147, 179]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[470, 153, 153, 191]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[413, 567, 310, 216]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_021.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[429, 577, 334, 277]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_022.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[454, 574, 341, 262]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_023.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[239, 549, 332, 245]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_024.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[181, 320, 134, 117]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_025.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[296, 217, 220, 168]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_029.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[570, 310, 282, 250]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_031.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[613, 339, 262, 240]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_032.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[299, 618, 403, 237]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_033.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[294, 226, 224, 169]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_034.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[261, 217, 220, 174]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_035.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[794, 410, 125, 87]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/DAPA_038.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[364, 202, 181, 206]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ELCO_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[337, 316, 338, 402]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ELCO_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[261, 268, 295, 435]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ELCO_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[212, 358, 269, 349]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ELCO_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[56, 361, 288, 341]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ELCO_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[332, 268, 292, 334]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLBA_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[616, 257, 337, 402]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLBA_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[443, 122, 115, 128]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLBA_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[432, 163, 242, 240]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLBA_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[525, 138, 314, 372]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLKA_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[535, 118, 306, 377]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLKA_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[528, 118, 325, 376]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLKA_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[552, 107, 250, 349]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FLKA_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[266, 75, 483, 839]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FUHI_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[280, 90, 528, 833]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FUHI_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[288, 84, 517, 818]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FUHI_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[543, 455, 206, 202]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FUHI_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[420, 359, 154, 141]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FUHI_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[382, 415, 223, 196]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/FUHI_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[301, 143, 172, 113]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HESN_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[442, 125, 186, 146]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HESN_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[447, 171, 154, 153]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HESN_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[282, 132, 163, 138]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HESN_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[216, 173, 306, 328]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[205, 113, 336, 500]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[195, 110, 349, 466]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[188, 153, 316, 468]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[179, 176, 353, 471]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[168, 136, 364, 523]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[382, 268, 127, 105]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[482, 277, 122, 94]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[545, 260, 103, 100]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/HUBL_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[224, 132, 577, 587]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[608, 323, 95, 90]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[297, 148, 477, 491]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[264, 138, 542, 630]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[309, 120, 453, 607]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[320, 148, 441, 627]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[296, 125, 518, 643]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/KIFO_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[219, 273, 693, 382]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/LOTI_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[393, 297, 316, 301]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/LOTI_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[350, 287, 309, 306]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/LOTI_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[287, 130, 452, 587]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/LOTI_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[317, 117, 464, 377]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/LOTI_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[334, 118, 462, 374]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/LOTI_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[425, 28, 252, 328]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[377, 41, 218, 338]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[352, 21, 260, 348]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[279, 85, 227, 252]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[382, 19, 238, 315]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[373, 18, 247, 323]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[529, 146, 170, 87]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[424, 28, 250, 313]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/MENE_018.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[462, 174, 54, 75]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/NIRO_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[460, 379, 190, 224]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[457, 372, 240, 169]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[492, 377, 133, 158]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[399, 374, 185, 165]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[399, 214, 98, 69]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[473, 273, 199, 168]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[452, 277, 186, 174]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[443, 280, 198, 193]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_021.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[414, 356, 156, 158]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_022.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[386, 367, 139, 138]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/ORPE_023.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[478, 80, 193, 199]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[438, 117, 234, 183]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[403, 118, 228, 184]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[405, 69, 248, 249]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_015.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[560, 70, 230, 239]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_016.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[414, 69, 247, 265]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[447, 47, 280, 255]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[482, 61, 276, 227]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[460, 61, 223, 242]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_021.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[492, 67, 252, 232]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_022.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[533, 56, 304, 260]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/OSCU_023.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[295, 318, 280, 341]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PAGY_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[306, 19, 427, 585]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PAGY_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[398, 8, 330, 503]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PAGY_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[248, 59, 267, 325]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PAGY_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[52, 184, 109, 118]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[129, 120, 648, 344]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[30, 224, 471, 316]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[904, 361, 95, 150]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[39, 295, 540, 363]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[844, 369, 155, 334]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_010.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[230, 594, 565, 349]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[32, 122, 108, 77]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_014.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[94, 359, 363, 254]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_018.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[341, 468, 469, 310]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[147, 287, 595, 374]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/PLBA_024.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[371, 237, 290, 306]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/POFR_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[427, 262, 227, 264]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/POFR_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[411, 227, 268, 326]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/POFR_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[220, 221, 313, 277]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/POFR_017.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[382, 491, 324, 212]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/POFR_022.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[125, 79, 563, 660]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SHST_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[134, 61, 557, 691]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SHST_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[352, 52, 577, 646]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SHST_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[259, 47, 505, 628]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SHST_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[370, 183, 515, 533]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SHST_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[407, 386, 139, 204]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_000.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[457, 409, 154, 196]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[424, 381, 157, 206]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[436, 341, 190, 193]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[429, 397, 153, 201]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[406, 313, 197, 242]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[440, 325, 175, 235]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[428, 325, 190, 229]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_007.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[425, 323, 171, 226]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/SIBA_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[436, 79, 259, 171]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[505, 61, 197, 166]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[415, 85, 211, 181]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[426, 85, 204, 181]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[269, 132, 398, 287]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_018.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[267, 150, 389, 260]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_019.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[248, 143, 413, 262]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[459, 99, 74, 67]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/STSP_026.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[714, 145, 218, 267]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[647, 400, 281, 206]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[533, 367, 47, 44]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_008.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[519, 229, 75, 120]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[516, 237, 92, 118]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_013.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[481, 183, 87, 120]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_020.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[489, 183, 108, 125]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_021.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[475, 130, 113, 103]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_022.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[473, 135, 92, 90]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_023.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[540, 120, 87, 89]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_024.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[492, 259, 186, 161]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/TOCI_031.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[342, 282, 207, 321]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/UNCU_002.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[297, 310, 292, 321]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/UNCU_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[309, 273, 292, 348]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/UNCU_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[482, 338, 189, 209]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/UNCU_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[335, 318, 217, 209]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/UNCU_006.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[373, 303, 116, 110]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_001.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[301, 260, 109, 107]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_003.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[299, 265, 109, 103]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_004.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[501, 328, 115, 89]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_005.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[412, 191, 110, 103]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_009.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[377, 148, 171, 117]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_010.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[411, 282, 470, 254]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_011.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[512, 277, 341, 224]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_012.png"
+        ]
+    },
+    {
+        "instruction": "<image>\u8bf7\u89c2\u5bdf\u8d85\u58f0\u56fe\u50cf\uff0c\u6307\u51fa\u56fe\u4e2d\u662f\u5426\u5b58\u5728\u4e73\u817a\u7ed3\u8282\u3002",
+        "input": "",
+        "output": "\u4e73\u817a\u7ed3\u8282\u5728\u56fe\u4e2d\u7684\u4f4d\u7f6e\u4e3a<bbox>[[390, 303, 106, 89]]</bbox>",
+        "images": [
+            "/root/autodl-fs/BUS-UCLM/images/VITR_028.png"
+        ]
+    }
+]

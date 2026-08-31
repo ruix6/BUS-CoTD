@@ -14,18 +14,28 @@ This explicit workflow is intended to improve diagnostic performance, enhance in
 
 ## Main Features
 
-* Workflow-oriented vision–language framework for breast ultrasound analysis
-* Lesion localization with bounding-box-based visual grounding
-* Lesion-guided ultrasound report generation
-* Explicit intermediate reasoning for breast lesion diagnosis
-* Evaluation on multiple public breast ultrasound datasets and a private clinical dataset
-* Retrospective reader study assessing AI-assisted diagnostic performance, interobserver agreement, BI-RADS consistency, report usability, and reading efficiency
+- Workflow-oriented vision–language framework for breast ultrasound analysis
+- Lesion localization with bounding-box-based visual grounding
+- Lesion-guided ultrasound report generation
+- Explicit intermediate reasoning for breast lesion diagnosis
+- Evaluation on multiple public breast ultrasound datasets and a private clinical dataset
+- Retrospective reader study assessing AI-assisted diagnostic performance, interobserver agreement, BI-RADS consistency, report usability, and reading efficiency
 
 ## Repository Status
 
 The code, training scripts, inference pipeline, and documentation are currently being organized.
 
-**The full code will be released soon.**
+## Repository Structure
+
+```
+BUS-CoTD/
+├── app/               # Software for the retrospective reader study
+├── test_files/        # Example files of the test set
+├── train_files/       # JSON annotation files used during training
+└── visualization/     # Code for analyzing and plotting reader study results
+```
+
+<br />
 
 ## Contact
 
